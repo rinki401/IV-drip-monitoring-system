@@ -1,0 +1,7 @@
+# Ignore secret configuration files
+firmware/esp8266-wifi/config.h
+
+# Ignore Arduino IDE build files
+*.hex
+*.bin
+*.elf
